@@ -7,4 +7,4 @@ Yeah :dancer: <br id="csdc"/>lol
 </svg>
 svg
 </p>
-<img src='http://blog.bnf.fr/uploads/lecteurs/2012/10/nouvelles_images.jp' alt="<p>prout</p>" id="image"/>
+<img src='http://blog.bnf.fr/uploads/lecteurs/2012/10/nouvelles_images.jpg' alt="<p>prout</p>" id="image"/>

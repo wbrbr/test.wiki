@@ -7,4 +7,4 @@ Yeah :dancer: <br id="csdc"/>lol
 </svg>
 svg
 </p>
-<img src='http://blog.bnf.fr/uploads/lecteurs/2012/10/nouvelles_images.jpg' alt="<>" id="wiki-rightbar" class="image_swag" onclick="console.log('coucou');"/>
+<img src='http://blog.bnf.fr/uploads/lecteurs/2012/10/nouvelles_images.jpg' alt="<>" id="rightbar" class="image_swag" onclick="console.log('coucou');"/>

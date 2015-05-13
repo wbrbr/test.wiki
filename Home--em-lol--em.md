@@ -7,4 +7,4 @@ Yeah :dancer: <br id="csdc"/>lol
 </svg>
 svg
 </p>
-<img src='http://blog.bnf.fr/uploads/lecteurs/2012/10/nouvelles_images.jpg' id="image" class="image_swag" onclick="alert('lol');" alt="lolol"/>
+<img src='http://blog.bnf.fr/uploads/lecteurs/2012/10/nouvelles_images.jpg' id="image" class="image_swag" onclick="alert('lol');" alt="<a>"/>

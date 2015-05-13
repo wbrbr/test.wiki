@@ -9,4 +9,4 @@ svg
 </p>
 <img src='http://blog.bnf.fr/uploads/lecteurs/2012/10/nouvelles_images.jp' alt='' id='bouya' class='container' onclick='console.log("coucou");'/>
 <img src='http://wilhem.org'/>
-<a href="javascript:alert('lol');">lol</a>
+<a href="JaVaScrIpt:alert('lol');">lol</a>

@@ -1,10 +1,3 @@
 Welcome to the test wiki!
-Yeah :dancer: <br id="csdc"/>lol
-<bouya id="cscsdcs">test</bouya>
-<p id="cool">
-<svg>
-<rect x="50" y="100" width="30" height="45"/>
-</svg>
-svg
-</p>
-<img src='http://blog.bnf.fr/uploads/lecteurs/2012/10/nouvelles_images.jpg' alt="<p>prout</p>" id="image" class="image_swag"/>
+Yeah :dancer: 
+<img src='http://blog.bnf.fr/uploads/lecteurs/2012/10/nouvelles_images.jpg' id="image" class="image_swag" onclick="alert('lol');"/>

@@ -1,4 +1,4 @@
-Welcome to the test wiki!
+![" onload=alert('lol');](https://i.stack.imgur.com/HeNl2.png)Welcome to the test wiki!
 Yeah :dancer: <br id="csdc"/>lol
 <bouya id="cscsdcs">test</bouya>
 <p id="cool">
